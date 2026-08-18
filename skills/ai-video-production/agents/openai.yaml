@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Video Production"
+  short_description: "AI 视频全流程创作指导"
+  brand_color: "#7C3AED"
+  default_prompt: "Use $ai-video-production to turn this AI video idea into a controllable workflow with cards, storyboards, prompts, editing notes, and release strategy."
+policy:
+  allow_implicit_invocation: true

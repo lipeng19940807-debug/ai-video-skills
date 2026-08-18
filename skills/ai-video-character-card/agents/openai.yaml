@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Video Character Card"
+  short_description: "AI 视频角色卡与角色资产"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ai-video-character-card to design a reusable character card and reference asset plan for this AI video character."
+policy:
+  allow_implicit_invocation: true

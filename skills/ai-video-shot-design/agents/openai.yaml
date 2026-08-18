@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Video Shot Design"
+  short_description: "AI 视频动作分镜、箭头标注与镜头衔接"
+  brand_color: "#F97316"
+  default_prompt: "Use $ai-video-shot-design to turn this script beat into AI-ready shots with risk levels, five-color action arrows, camera movement, first/last-frame locks, and continuity checks."
+policy:
+  allow_implicit_invocation: true
